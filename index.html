@@ -1,1 +1,106 @@
+<!-- index.html -->
 
+<!DOCTYPE html>
+
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khu Phố Du Lịch An Thượng</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>An Thượng Travel</h1>
+  <div>
+    <button class="toggle-btn" onclick="toggleTheme()">Ban Ngày / Ban Đêm</button>
+    <button class="toggle-btn" onclick="toggleLang()">VI / EN</button>
+    <nav>
+      <a href="#anthuong">An Thượng</a>
+      <a href="#tuyen-duong">Tuyến đường</a>
+      <a href="#ban-do">Bản đồ</a>
+      <a href="#le-hoi">Lễ hội</a>
+    </nav>
+  </div>
+</header>
+
+<section class="menu-section" id="anthuong">
+<h2>An Thượng 1 → 9</h2>
+<!-- An Thượng 1 -->
+<div class="card">
+  <h3>An Thượng 1 - Ẩm thực</h3>
+  <p>Quán Burger Bros – Hamburger & Coffee</p>
+  <p>Số điện thoại: <strong>0912345678</strong></p>
+  <p>Giá tham khảo: 100k – 250k VNĐ</p>
+  <img src="https://via.placeholder.com/300x150?text=Burger+Bros" alt="Burger Bros">
+</div>
+<div class="card">
+  <h3>An Thượng 1 - Quán Bar</h3>
+  <p>Sky Lounge – Bar rooftop đẹp view biển</p>
+  <p>Địa chỉ: 123 Hoàng Kế Viêm</p>
+  <p>Giá tham khảo: 150k – 300k VNĐ</p>
+  <img src="https://via.placeholder.com/300x150?text=Sky+Lounge" alt="Sky Lounge">
+</div>
+<div class="card">
+  <h3>An Thượng 1 - Khu nghỉ dưỡng</h3>
+  <p>Sunset Resort – Resort 4 sao</p>
+  <p>Số điện thoại: 0987654321</p>
+  <p>Giá tham khảo: 1.2 triệu – 3 triệu/đêm</p>
+  <img src="https://via.placeholder.com/300x150?text=Sunset+Resort" alt="Sunset Resort">
+</div>
+
+<!-- An Thượng 2 → 9 copy tương tự với placeholder -->
+
+</section>
+
+<section class="menu-section" id="tuyen-duong">
+<h2>Tuyến đường chính</h2>
+<div class="card">
+  <h3>Hoàng Kế Viêm</h3>
+  <p>Quán ăn, bar nổi bật: Sky Lounge, Burger Bros</p>
+  <img src="https://via.placeholder.com/300x150?text=Hoang+Ke+Viem" alt="Hoàng Kế Viêm">
+</div>
+<div class="card">
+  <h3>Châu Thị Vĩnh Tế</h3>
+  <p>Quán ăn, bar nổi bật: Sushi Hằng, Coffee Six On Six</p>
+  <img src="https://via.placeholder.com/300x150?text=Chau+Thi+Vinh+Te" alt="Châu Thị Vĩnh Tế">
+</div>
+<div class="card">
+  <h3>Ngô Thì Sĩ</h3>
+  <p>Quán ăn, bar nổi bật: Bia Tươi, Pizza An Thượng</p>
+  <img src="https://via.placeholder.com/300x150?text=Ngo+Thi+Si" alt="Ngô Thì Sĩ">
+</div>
+<div class="card">
+  <h3>Mai Thúc Lân</h3>
+  <p>Quán ăn, bar nổi bật: Coffee & Bakery, Bar Sunset</p>
+  <img src="https://via.placeholder.com/300x150?text=Mai+Thuc+Lan" alt="Mai Thúc Lân">
+</div>
+</section>
+
+<section class="menu-section" id="ban-do">
+<h2>Bản đồ 3D</h2>
+<div class="card">
+  <img src="https://maps.googleapis.com/maps/api/staticmap?center=Da+Nang&zoom=13&size=600x300&maptype=roadmap" alt="Bản đồ">
+</div>
+</section>
+
+<section class="menu-section" id="le-hoi">
+<h2>Lễ hội</h2>
+<div class="card">
+  <h3>Lễ hội biển Đà Nẵng</h3>
+  <p>Thời gian: 1/6 - 3/6 | Địa điểm: Bãi biển Mỹ Khê</p>
+</div>
+</section>
+
+<section class="menu-section" id="chatbot">
+<h2>Chatbot hỗ trợ du lịch</h2>
+<textarea id="chat-input" placeholder="Nhập câu hỏi..." rows="2" style="width:100%;"></textarea>
+<button onclick="sendChat()">Gửi</button>
+<div id="chat-response"></div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

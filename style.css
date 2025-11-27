@@ -1,0 +1,49 @@
+/* style.css */
+:root {
+--primary:#0f6cff;
+--secondary:#333;
+--bg-day:#f5f5f5;
+--bg-night:#1a1a2e;
+--text-day:#000;
+--text-night:#fff;
+}
+
+body {
+margin:0;
+font-family: Arial, sans-serif;
+background: var(--bg-day);
+color: var(--text-day);
+transition: all 0.3s;
+}
+
+header {
+background: var(--primary);
+color:#fff;
+padding:10px 20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position: sticky;
+top:0;
+}
+
+header h1 {margin:0; font-size:20px;}
+nav a {
+color:#fff; text-decoration:none; margin-left:15px; font-weight:bold;
+}
+nav a:hover {text-decoration: underline;}
+
+.menu-section {padding:20px;}
+.menu-section h2 {margin-top:0;}
+.card {
+background:#fff; color:#000; padding:10px; margin:10px 0; border-radius:5px;
+}
+.card img {width:100%; max-width:300px; border-radius:5px;}
+.toggle-btn {
+margin-left:15px;
+padding:5px 10px;
+cursor:pointer;
+background:#fff;color:var(--primary);
+border:none;border-radius:4px;font-weight:bold;
+}
+.hidden {display:none;}
